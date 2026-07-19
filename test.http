@@ -1,0 +1,14 @@
+### Obtener todos los superhéroes
+GET http://localhost:3000/superheroes
+
+###
+
+### Agregar un nuevo superhéroe
+POST http://localhost:3000/superheroes
+Content-Type: application/json
+
+{
+    "nombre": "Messi",
+    "universo": "Argentina",
+    "poder": "GOLAZO"
+}
